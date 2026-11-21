@@ -82,6 +82,7 @@ github-cloud.s3.amazonaws.com
 github-production-release-asset-2e65be.s3.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
 github-production-repository-file-5c1aeb.s3.amazonaws.com
+githubusercontent.com
 
 # Developer ecosystems
 gitlab.com
@@ -429,8 +430,15 @@ vot-worker.eu.cc
 #uptimerobot
 dashboard.uptimerobot.com
 uptimerobot.com
-githubusercontent.com
-github.com
 cdn.jsdelivr.net
 icons.bitwarden.net
-community-scripts.org
+
+#gemini
+commgemini.google.com
+aistudio.google.com
+generativelanguage.googleapis.com
+alkalimakersuite-pa.clients6.google.com
+accounts.google.com
+oauth2.googleapis.com
+www.googleapis.comunity-scripts.org
+
