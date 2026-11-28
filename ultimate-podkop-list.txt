@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1531
+# Domains: 1532
 
 10minutemail.com
 1337x.to
@@ -257,7 +257,7 @@ coldfilm.ink
 coldfilm.xyz
 colta.ru
 comments.app
-commgemini.google.com
+community-scripts.org
 community.sophos.com
 connect.ngrok-agent.com
 connectivitycheck.gstatic.com
@@ -435,6 +435,7 @@ filmix.la
 firebaseapp.com
 firebaseinstallations.googleapis.com
 firebaseio.com
+firehol.org
 fivetran.com
 flathub.org
 flatpak.org
@@ -1481,7 +1482,7 @@ wonderzine.com
 workers.dev
 wpengine.com
 wunderground.com
-www.googleapis.comunity-scripts.org
+www.googleapis.com
 www3.corsair.com
 x-minus.pro
 x.ai
