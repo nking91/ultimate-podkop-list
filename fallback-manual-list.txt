@@ -434,11 +434,12 @@ cdn.jsdelivr.net
 icons.bitwarden.net
 
 #gemini
-commgemini.google.com
+www.googleapis.com
 aistudio.google.com
 generativelanguage.googleapis.com
 alkalimakersuite-pa.clients6.google.com
 accounts.google.com
 oauth2.googleapis.com
-www.googleapis.comunity-scripts.org
+community-scripts.org
+firehol.org
 
