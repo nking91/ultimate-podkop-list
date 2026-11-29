@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1532
+# Domains: 1571
 
 10minutemail.com
 1337x.to
@@ -20,6 +20,7 @@ a-vrv.akamaized.net
 abercrombie.com
 abook-club.ru
 academy.terrasoft.ua
+accountcapabilities-pa.googleapis.com
 accounts.google.com
 accrescent.app
 activatica.org
@@ -33,11 +34,14 @@ adobe.net
 ads-twitter.com
 adultmult.tv
 affinity.studio
+agentaicode.googleapis.com
 agents.media
 ahrefs.com
 ai-chat.bsg.brave.com
 ai.com
 ai.google.dev
+ai.studio
+aicode.googleapis.com
 aida.googleapis.com
 aircanada.com
 aisandbox-pa.googleapis.com
@@ -49,7 +53,9 @@ akc.org
 aliexpress-media.com
 aliexpress.com
 aliexpress.ruexpress
+alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimining-pa.googleapis.com
 all3dp.com
 allegro.pl
 alphacoders.com
@@ -87,6 +93,7 @@ anthropic.qualtrics.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
 any.do
 aol.com
@@ -99,6 +106,9 @@ api.snapcraft.io
 api.theins.info
 api.themoviedb.org
 apkmirror.com
+appsgenaiserver-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
 arbat.media
 arc.net
 archive-it.org
@@ -235,6 +245,8 @@ clickup.com
 clients6.google.com
 clip.opus.pro
 clipdrop.co
+cloudaicompanion.googleapis.com
+cloudcode-pa.googleapis.com
 cloudflare-dns.com
 cloudflare.com
 cloudflareinsights.com
@@ -246,6 +258,7 @@ cnd2exp.online
 cock.li
 code.gist.build
 code.visualstudio.com
+codeassist.google.com
 codeberg.org
 codeium.com
 codelinaro.org
@@ -283,6 +296,7 @@ cvedetails.com
 cyberghostvpn.com
 cyxymu.info
 daemon-tools.cc
+daily-cloudcode-pa.googleapis.com
 dailylviv.com
 dailymotion.com
 danbooru.donmai.us
@@ -446,6 +460,8 @@ flir.com
 flir.eu
 flisland.net
 flourish.studio
+flow.google
+flow.google.com
 fls.guru
 fluke.com
 flukenetworks.com
@@ -485,6 +501,10 @@ gelbooru.com
 geller-pa.googleapis.com
 gemini.google
 gemini.google.com
+gemini.gstatic.com
+geminiweb-pa.clients.google.com
+geminiweb-pa.clients6.google.com
+gemma.ai
 generativeai.google
 generativelanguage.googleapis.com
 genspark.ai
@@ -693,6 +713,9 @@ krymr.com
 kupujemprodajem.com
 kym-cdn.com
 labs.google
+labs.google.com
+labstailwind-pa.googleapis.com
+labstailwind.pa.googleapis.com
 lambdalabs.com
 lamcdn.net
 langdock.com
@@ -866,8 +889,12 @@ nnmstatic.win
 nordaccount.com
 nordcdn.com
 nordvpn.com
+notebook.google
+notebook.google.com
+notebooklm-pa.googleapis.com
 notebooklm.google
 notebooklm.google.com
+notebooklm.googleapis.com
 notepad-plus-plus.org
 notion-emojis.s3-us-west-2.amazonaws.com
 notion-static.com
@@ -897,6 +924,7 @@ ocstore.com
 octopus.do
 oculus.com
 office.com
+ogads-pa.clients6.google.com
 ohmyswift.ru
 oi.legal
 okx.com
@@ -909,6 +937,8 @@ onfastspring.com
 onlinesim.io
 onshape.com
 ookla.com
+opal.google
+opal.google.com
 open-meteo.com
 openai.com
 openaiapi-site.azureedge.net
@@ -1131,6 +1161,7 @@ sankakuapi.com
 sankakucomplex.com
 sankakustatic.com
 sap.com
+save-pa.googleapis.com
 saverudata.net
 scdn.co
 schneider-electric.com
@@ -1158,6 +1189,7 @@ sdxcentral.com
 se.com
 seamlessupdate.app
 searchfloor.org
+searchlabspartnerservice-pa.googleapis.com
 seasonvar.ru
 seconddinnertech.com
 selezen.org
@@ -1182,6 +1214,8 @@ showip.net
 sibreal.org
 signal.art
 signal.org
+signaler-pa.clients6.google.com
+signaler-pa.googleapis.com
 sigsauer.com
 simplex.chat
 simplex.im
@@ -1256,6 +1290,7 @@ strana.today
 strava.com
 stream.meet.google.com
 streamable.com
+subscriptionsfirstparty-pa.googleapis.com
 substack.com
 substackcdn.com
 suggestqueries.google.com
@@ -1282,6 +1317,7 @@ t.co
 t.me
 tableau.com
 talosintelligence.com
+taskassist-pa.googleapis.com
 tayga.info
 tdesktop.com
 te-st.org
@@ -1450,6 +1486,7 @@ vscode.dev
 vyos.io
 w.atwiki.jp
 wa.me
+waa-pa.clients6.google.com
 walmart.com
 watchguard.com
 watermarkremover.io
@@ -1457,6 +1494,7 @@ wbagora.com
 wbgames.com
 wdfiles.com
 weather.com
+webchannel-alkalimakersuite-pa.clients6.google.com
 webmd.com
 webnames.ca
 webtoons.com
@@ -1490,6 +1528,7 @@ x.com
 xbox.com
 xboxlive.com
 xboxservices.com
+xga-serving-pa.googleapis.com
 xhamster.com
 xhamsterlive.com
 xhcdn.com
