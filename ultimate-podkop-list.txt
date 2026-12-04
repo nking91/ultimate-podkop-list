@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1571
+# Domains: 1573
 
 10minutemail.com
 1337x.to
@@ -884,6 +884,7 @@ nintendo.com
 nintendo.net
 nippon.com
 nitropdf.com
+nnm-club.me
 nnmclub.to
 nnmstatic.win
 nordaccount.com
@@ -1313,6 +1314,7 @@ swissinfo.ch
 synoforum.com
 syslog-ng.com
 t-invariant.org
+t-ru.org
 t.co
 t.me
 tableau.com
