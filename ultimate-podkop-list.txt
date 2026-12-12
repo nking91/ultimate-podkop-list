@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1578
+# Domains: 1596
 
 10minutemail.com
 1337x.to
@@ -183,6 +183,8 @@ broadcom.com
 broncosportforum.com
 bsky.app
 bsky.social
+bt2.t-ru.org
+bt3.t-ru.org
 bt4.t-ru.org
 bt4gprx.com
 btdig.com
@@ -953,6 +955,7 @@ openrouter.ai
 opensanctions.org
 opensea.io
 openstreetmap.org
+opentor.net
 opentrackr.org
 opposition-news.com
 oracle.com
@@ -1387,6 +1390,21 @@ toolbox.app
 torproject.org
 torrenteditor.com
 torrentgalaxy.to
+tr5.kinox2me.com
+tr5.kinox4you.com
+tr5.tor2me.info
+tr5.tor4me.info
+tr5.torrent4me.com
+tr5.zal-2me.com
+tr5.zal-4you.com
+tr5.zalx2me.com
+tr5.zalx4you.com
+tracker.bt4g.com
+tracker.onetracker.net
+tracker.opentrackr.org
+tracker.pmman.tech
+tracker.qu.ax
+tracker.torrent.eu.org
 trae.ai
 trailblazer.me
 trailhead.com
