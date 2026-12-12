@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1577
+# Domains: 1578
 
 10minutemail.com
 1337x.to
@@ -659,6 +659,7 @@ internalfb.com
 intuit.com
 intuitibits.com
 ionos.com
+ipleak.net
 iptv.online
 ironfoxoss.org
 is.fi
