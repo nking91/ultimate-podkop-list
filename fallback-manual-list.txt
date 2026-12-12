@@ -520,6 +520,24 @@ nnmclub.to
 nnm-club.me
 bt4.t-ru.org
 ipleak.net
+bt2.t-ru.org
+bt3.t-ru.org
+tr5.kinox2me.com
+tr5.kinox4you.com
+tr5.tor2me.info
+tr5.tor4me.info
+tr5.torrent4me.com
+tr5.zalx2me.com
+tr5.zalx4you.com
+tr5.zal-2me.com
+tr5.zal-4you.com
+tracker.bt4g.com
+tracker.onetracker.net
+tracker.pmman.tech
+opentor.net
+tracker.opentrackr.org
+tracker.qu.ax
+tracker.torrent.eu.org
 
 #matrix
 matrix.org
