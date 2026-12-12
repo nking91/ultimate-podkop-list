@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1576
+# Domains: 1577
 
 10minutemail.com
 1337x.to
@@ -183,6 +183,7 @@ broadcom.com
 broncosportforum.com
 bsky.app
 bsky.social
+bt4.t-ru.org
 bt4gprx.com
 btdig.com
 btod.com
