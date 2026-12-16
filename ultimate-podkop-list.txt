@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1597
+# Domains: 1598
 
 10minutemail.com
 1337x.to
@@ -830,6 +830,7 @@ monolisa.dev
 monoprice.com
 more.fm
 morphe-patches.software
+morphe.software
 moscowtimes.ru
 mouser.com
 mouser.fi
