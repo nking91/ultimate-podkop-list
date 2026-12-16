@@ -543,3 +543,6 @@ tracker.torrent.eu.org
 matrix.org
 element.io
 vector.im
+
+#morphe
+morphe-patches.software
