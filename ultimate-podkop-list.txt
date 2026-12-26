@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1598
+# Domains: 1617
 
 10minutemail.com
 1337x.to
@@ -22,6 +22,8 @@ abook-club.ru
 academy.terrasoft.ua
 accountcapabilities-pa.googleapis.com
 accounts.google.com
+accounts.spacexsi.com
+accounts.x.ai
 accrescent.app
 activatica.org
 adguard-vpn.com
@@ -99,12 +101,14 @@ any.do
 aol.com
 api.deepseek.com
 api.github.com
+api.grok.com
 api.jetbrains.ai
 api.nuget.org
 api.service-kp.com
 api.snapcraft.io
 api.theins.info
 api.themoviedb.org
+api.x.ai
 apkmirror.com
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
@@ -117,6 +121,7 @@ archive.ph
 archiveofourown.org
 arduino.cc
 as6723.net
+assets.grok.com
 assets.heroku.com
 atlassian.com
 atn.ua
@@ -128,6 +133,9 @@ audio-ak-spotify-com.akamaized.net
 audiobookbay.lu
 augmentcode.com
 auth.docker.io
+auth.grok.com
+auth.grokipedia.com
+auth.grokusercontent.com
 auth0.openai.com
 autodesk.com
 avatars.githubusercontent.com
@@ -210,6 +218,7 @@ cats.com
 cbilling.eu
 cbilling.vip
 cdn-telegram.org
+cdn.grok.com
 cdn.jsdelivr.net
 cdn.web-platform.io
 cdnbunny.org
@@ -277,6 +286,7 @@ community-scripts.org
 community.sophos.com
 connect.ngrok-agent.com
 connectivitycheck.gstatic.com
+console.x.ai
 contabo.com
 contest.com
 coomer.su
@@ -362,6 +372,7 @@ disneyplus.com
 dmcdn.net
 docker.com
 docker.io
+docs.grok.com
 docs.liquibase.com
 document360.com
 document360.io
@@ -572,7 +583,10 @@ graty.me
 graylog.org
 grizzlysms.com
 grok.com
+grok.me
 grok.x.com
+grokipedia.com
+grokusercontent.com
 groq.com
 groupon.com
 gstatic.com
@@ -773,6 +787,7 @@ mailo.com
 make.com
 makersuite.google.com
 malwarebytes.com
+management-api.x.ai
 manga-chan.me
 mangadex.org
 mangahub.ru
@@ -1267,6 +1282,7 @@ soundcloud.com
 sourceforge.net
 sovetromantica.com
 spacelift.io
+spacexsi.com
 speechs3proto2-pa.googleapis.com
 speedtest.net
 spektr.press
@@ -1287,6 +1303,7 @@ startpage.com
 static.crates.io
 static.lostfilm.top
 statology.org
+status.x.ai
 steamcommunity.com
 steamcontent.com
 steampowered.com
@@ -1473,6 +1490,7 @@ uploads.github.com
 uptimerobot.com
 upwork.com
 urlr.me
+us.api.grok.com
 usa.one
 usatoday.com
 user-images.githubusercontent.com
@@ -1548,6 +1566,7 @@ workers.dev
 wpengine.com
 wunderground.com
 www.googleapis.com
+www.grok.com
 www3.corsair.com
 x-minus.pro
 x.ai
