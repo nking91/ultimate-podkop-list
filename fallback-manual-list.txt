@@ -50,6 +50,29 @@ anthropic.com
 claude.ai
 claudeusercontent.com
 
+# grok
+accounts.spacexsi.com
+accounts.x.ai
+api.grok.com
+api.x.ai
+assets.grok.com
+auth.grok.com
+auth.grokipedia.com
+auth.grokusercontent.com
+cdn.grok.com
+console.x.ai
+docs.grok.com
+grok.com
+grok.me
+grokipedia.com
+grokusercontent.com
+management-api.x.ai
+spacexsi.com
+status.x.ai
+us.api.grok.com
+www.grok.com
+x.ai
+
 # Google AI and developer services
 gemini.google.com
 bard.google.com
