@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1617
+# Domains: 1612
 
 10minutemail.com
 1337x.to
@@ -598,7 +598,6 @@ habr.com
 hackernoon.com
 hackmd.io
 halooglasi.com
-hangouts.googleapis.com
 hashicorp.com
 haydaygame.com
 hbo.com
@@ -812,9 +811,6 @@ medicalnewstoday.com
 medium.com
 mediumcdn.com
 meduza.io
-meet.google.com
-meetings.clients6.google.com
-meetings.googleapis.com
 meetup.com
 mega.io
 mega.nz
@@ -1315,7 +1311,6 @@ storage.googleapis.com
 strana.news
 strana.today
 strava.com
-stream.meet.google.com
 streamable.com
 subscriptionsfirstparty-pa.googleapis.com
 substack.com
