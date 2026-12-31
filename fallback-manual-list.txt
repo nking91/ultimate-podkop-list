@@ -361,6 +361,7 @@ bunnycdn.com
 
 # Privacy and VPN
 mullvad.net
+myrsv.live
 links.rsv.today
 windscribe.com
 nordvpn.com
