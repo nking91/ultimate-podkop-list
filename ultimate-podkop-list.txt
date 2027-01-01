@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1619
+# Domains: 1621
 
 10minutemail.com
 1337x.to
@@ -293,6 +293,7 @@ coomer.su
 copilot.microsoft.com
 corsair.com
 coursera.org
+coverartarchive.org
 cpu-monkey.com
 crates.io
 credly.com
@@ -437,6 +438,7 @@ f1.com
 f95-zone.to
 facebook.com
 facebook.net
+fanart.tv
 fansly.com
 fapello.com
 fast-torrent.club
