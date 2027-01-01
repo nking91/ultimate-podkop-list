@@ -572,3 +572,11 @@ vector.im
 #morphe
 morphe-patches.software
 morphe.software
+
+#lidarr
+lidarr.audio
+musicbrainz.org
+coverartarchive.org
+archive.org
+fanart.tv
+theaudiodb.com
