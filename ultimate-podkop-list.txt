@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1626
+# Domains: 1627
 
 10minutemail.com
 1337x.to
@@ -985,6 +985,7 @@ oracle.com
 oraclecloud.com
 origin.com
 osm.org
+osslessclub.com
 ovd.info
 ovd.legal
 ovd.news
