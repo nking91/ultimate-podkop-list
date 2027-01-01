@@ -775,6 +775,7 @@ liveuamap.com
 locals.md
 lolz.guru
 lookerstudio.google.com
+losslessclub.com
 lostfilm.download
 lostfilm.tv
 lostfilm.tw
@@ -985,7 +986,6 @@ oracle.com
 oraclecloud.com
 origin.com
 osm.org
-osslessclub.com
 ovd.info
 ovd.legal
 ovd.news
