@@ -2,7 +2,7 @@
 # Автоматически обновляемый список доменов для маршрутизации через прокси.
 # Источник: itdoginfo/allow-domains (Russia inside + сервисные списки).
 # Один домен на строку. Поддомены покрываются правилом domain suffix Podkop.
-# Domains: 1624
+# Domains: 1625
 
 10minutemail.com
 1337x.to
@@ -1414,6 +1414,7 @@ ton.org
 toolbox.app
 torproject.org
 torrent9.to
+torrent911.rocks
 torrenteditor.com
 torrentgalaxy.to
 tr5.kinox2me.com
